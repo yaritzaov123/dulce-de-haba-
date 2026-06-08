@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dulce de Haba Tradicional</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body{
+        background:#fff8f0;
+        color:#333;
+    }
+
+    header{
+        background:linear-gradient(90deg,#8b4513,#d2691e);
+        color:white;
+        text-align:center;
+        padding:40px 20px;
+    }
+
+    header h1{
+        font-size:3rem;
+    }
+
+    header p{
+        margin-top:10px;
+        font-size:1.2rem;
+    }
+
+    .contenedor{
+        width:90%;
+        margin:auto;
+        padding:40px 0;
+    }
+
+    .galeria{
+        display:grid;
+        grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+        gap:20px;
+    }
+
+    .galeria img{
+        width:100%;
+        height:250px;
+        object-fit:cover;
+        border-radius:15px;
+        transition:0.4s;
+        box-shadow:0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    .galeria img:hover{
+        transform:scale(1.05);
+    }
+
+    .info{
+        margin-top:50px;
+        background:white;
+        padding:30px;
+        border-radius:15px;
+        box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .info h2{
+        color:#8b4513;
+        margin-bottom:15px;
+    }
+
+    .precios{
+        margin-top:20px;
+    }
+
+    table{
+        width:100%;
+        border-collapse:collapse;
+        margin-top:15px;
+    }
+
+    table th, table td{
+        border:1px solid #ddd;
+        padding:12px;
+        text-align:center;
+    }
+
+    table th{
+        background:#d2691e;
+        color:white;
+    }
+
+    .contacto{
+        margin-top:30px;
+        background:#f4e1c1;
+        padding:20px;
+        border-radius:10px;
+    }
+
+    footer{
+        background:#8b4513;
+        color:white;
+        text-align:center;
+        padding:20px;
+        margin-top:40px;
+    }
+
+    .boton{
+        display:inline-block;
+        margin-top:20px;
+        padding:12px 25px;
+        background:#d2691e;
+        color:white;
+        text-decoration:none;
+        border-radius:10px;
+        transition:0.3s;
+    }
+
+    .boton:hover{
+        background:#8b4513;
+    }
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>Dulce de Haba Tradicional</h1>
+    <p>Sabor artesanal y tradición mexicana</p>
+</header>
+
+<div class="contenedor">
+
+    <!-- GALERÍA -->
+    <section>
+        <h2 style="margin-bottom:20px; color:#8b4513;">Galería</h2>
+
+        <div class="galeria">
+             <img src="img/imagen1.jpg" alt="Dulce de haba" width="300">
+
+             <img src="img/imagen2.jpg" alt="Dulce" width="300">
+
+             <img src="img/imagen3.jpg" alt="Haba en dulce" width="300">
+
+             <img src="img/imagen4.jpg" alt="Dulce de haba en plato" width="300">
+        </div>
+    </section>
+
+    <!-- INFORMACIÓN -->
+    <section class="info">
+        <h2>¿Qué es el Dulce de Haba?</h2>
+
+        <p>
+            El dulce de haba es un postre tradicional elaborado con haba molida,
+            azúcar y ingredientes naturales. Es reconocido por su sabor casero,
+            textura suave y gran valor cultural en diversas regiones de México.
+        </p>
+
+        <!-- PRECIOS -->
+        <div class="precios">
+            <h2>Lista de Precios</h2>
+
+            <table>
+                <tr>
+                    <th>Presentación</th>
+                    <th>Precio</th>
+                </tr>
+
+                <tr>
+                    <td>Bolsa pequeña</td>
+                    <td>$25 MXN</td>
+                </tr>
+
+                <tr>
+                    <td>Bolsa mediana</td>
+                    <td>$50 MXN</td>
+                </tr>
+
+                <tr>
+                    <td>Caja familiar</td>
+                    <td>$120 MXN</td>
+                </tr>
+
+                <tr>
+                    <td>Pedido especial</td>
+                    <td>Consultar</td>
+                </tr>
+            </table>
+        </div>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+    <style>
+        /* Estilos básicos para la sección de contacto */
+        .contacto {
+            text-align: center;
+            padding: 20px;
+            background-color: #f4f4f4;
+            border-radius: 10px;
+            max-width: 400px;
+            margin: 30px auto;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .contacto img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 15px;
+        }
+        .contacto a {
+            display: inline-block;
+            margin: 10px;
+            text-decoration: none;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 5px;
+        }
+        .whatsapp {
+            background-color: #25D366;
+        }
+        .facebook {
+            background-color: #1877F2;
+        }
+    </style>
+</head>
+<body>
+
+    <section class="contacto">
+        <!-- Foto de perfil -->
+        <img src="img/yo.jpg" alt="Foto de perfil">
+
+        <h2>Contáctanos</h2>
+
+        <!-- Enlace a WhatsApp -->
+        <a class="whatsapp" href="https://wa.me/9531728841" target="_blank">
+            📱 WhatsApp
+        </a>
+
+        
+
+
+        <!-- MÁS INFORMACIÓN -->
+        <div style="margin-top:30px;">
+            <h2>Más Información</h2>
+
+            <p>
+                Elaboramos dulces artesanales con recetas tradicionales y productos
+                naturales de alta calidad. También realizamos pedidos para eventos,
+                ferias, fiestas y regalos personalizados.
+            </p>
+        </div>
+
+    </section>
+
+</div>
+
+<footer>
+    <p>© 2026 Dulce de Haba Tradicional | Oaxaca, México</p>
+</footer>
+
+</body>
+</html>
